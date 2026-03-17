@@ -85,10 +85,11 @@ public class Main {
 
     public static void exibeListaII(List<Empregado> lista){
         for (Empregado empregado : lista){
-            System.out.println("Id: " + empregado.getId());
+            System.out.println(empregado);
+            /* System.out.println("Id: " + empregado.getId());
             System.out.println("Nome: " + empregado.getNome());
             System.out.println("Salário: R$ " + empregado.getSalario());
-            System.out.println();
+            System.out.println();*/
         }
 
     }
